@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | Kyankima Women's Cooperative</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="topbar">📞 +256 700 123 456 &nbsp;|&nbsp; ✉️ info@kyankimawomen.org &nbsp;|&nbsp; 🌍 Kampala, Uganda</div>
+
+  <nav>
+    <div class="nav-inner">
+      <div class="logo">
+        <div class="logo-icon">🌿</div>
+        <div class="logo-text">Kyankima<span>Women's Cooperative</span></div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="health.html">Health Tips</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <button class="hamburger" onclick="toggleNav()" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> › Products</p>
+      <h1>Our Products</h1>
+      <p>23 quality products — agricultural produce and handcrafted goods made with care by our cooperative members.</p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="section">
+    <div class="container">
+
+      <!-- FILTER TABS -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" onclick="filterProducts('all', this)">All Products (23)</button>
+        <button class="filter-tab" onclick="filterProducts('agricultural', this)">🌾 Agricultural</button>
+        <button class="filter-tab" onclick="filterProducts('handicraft', this)">🧺 Handicrafts</button>
+        <button class="filter-tab" onclick="filterProducts('food', this)">🍯 Food &amp; Honey</button>
+      </div>
+
+      <!-- PRODUCTS GRID -->
+      <div class="cards-grid" id="productsGrid">
+
+        <!-- AGRICULTURAL PRODUCTS -->
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🌽</div>
+          <div class="card-body">
+            <h3>Maize (Posho Corn)</h3>
+            <p>Fresh, sun-dried maize grains. Ideal for making posho flour and animal feed. Harvested twice a year.</p>
+            <span class="price-tag">UGX 3,500 / kg</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🫘</div>
+          <div class="card-body">
+            <h3>Dry Beans</h3>
+            <p>Nutritious red kidney beans and sugar beans grown organically on cooperative land.</p>
+            <span class="price-tag">UGX 4,000 / kg</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🥜</div>
+          <div class="card-body">
+            <h3>Groundnuts</h3>
+            <p>High-quality raw groundnuts, perfect for making groundnut paste (ebinyebwa) or roasting.</p>
+            <span class="price-tag">UGX 5,000 / kg</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🍠</div>
+          <div class="card-body">
+            <h3>Sweet Potatoes</h3>
+            <p>Orange-fleshed sweet potatoes rich in Vitamin A. Grown without chemical pesticides.</p>
+            <span class="price-tag">UGX 1,500 / kg</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🍌</div>
+          <div class="card-body">
+            <h3>Matooke (Plantain)</h3>
+            <p>Fresh green matooke bunches ready for cooking. A staple food of central Uganda.</p>
+            <span class="price-tag">UGX 8,000 / bunch</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🥬</div>
+          <div class="card-body">
+            <h3>Nakati (African Eggplant Leaves)</h3>
+            <p>Fresh nakati leaves for cooking nutritious local dishes. Harvested weekly.</p>
+            <span class="price-tag">UGX 1,000 / bunch</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🌿</div>
+          <div class="card-body">
+            <h3>Dried Herb Mix</h3>
+            <p>A blend of locally sourced dried herbs: rosemary, basil, lemongrass and thyme.</p>
+            <span class="price-tag">UGX 8,000 / pack</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🥕</div>
+          <div class="card-body">
+            <h3>Carrots</h3>
+            <p>Fresh carrots grown on cooperative gardens. Great for soups, salads and juicing.</p>
+            <span class="price-tag">UGX 2,000 / kg</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🌶️</div>
+          <div class="card-body">
+            <h3>Hot Pepper (Dry)</h3>
+            <p>Sun-dried hot pepper for adding flavour to soups and stews. Locally grown variety.</p>
+            <span class="price-tag">UGX 6,000 / pack</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="agricultural">
+          <div class="card-img">🍅</div>
+          <div class="card-body">
+            <h3>Tomatoes</h3>
+            <p>Fresh red tomatoes harvested from cooperative gardens. Available seasonally.</p>
+            <span class="price-tag">UGX 2,500 / kg</span>
+          </div>
+        </div>
+
+        <!-- FOOD & HONEY PRODUCTS -->
+        <div class="card" data-category="food">
+          <div class="card-img">🍯</div>
+          <div class="card-body">
+            <h3>Pure Raw Honey</h3>
+            <p>100% natural honey from local beehives. Rich in antioxidants, unprocessed and unfiltered.</p>
+            <span class="price-tag">UGX 15,000 / jar</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="food">
+          <div class="card-img">🥜</div>
+          <div class="card-body">
+            <h3>Groundnut Paste</h3>
+            <p>Freshly ground homemade groundnut paste (peanut butter) with no added sugar or oil.</p>
+            <span class="price-tag">UGX 7,000 / jar</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="food">
+          <div class="card-img">🌾</div>
+          <div class="card-body">
+            <h3>Millet Flour</h3>
+            <p>Finely ground millet flour for making millet bread, porridge and local beverages.</p>
+            <span class="price-tag">UGX 4,500 / kg</span>
+          </div>
+        </div>
+
+        <!-- HANDICRAFT PRODUCTS -->
+        <div class="card" data-category="handicraft">
+          <div class="card-img">🧺</div>
+          <div class="card-body">
+            <h3>Woven Raffia Basket</h3>
+            <p>Beautifully handwoven raffia baskets. Perfect for storage, shopping or as gifts.</p>
+            <span class="price-tag">UGX 25,000 / piece</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="handicraft">
+          <div class="card-img">🪣</div>
+          <div class="card-body">
+            <h3>Storage Pot (Clay)</h3>
+            <p>Traditional handmade clay storage pots for keeping water and grain cool and safe.</p>
+            <span class="price-tag">UGX 18,000 / pot</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="handicraft">
+          <div class="card-img">👜</div>
+          <div class="card-body">
+            <h3>Banana Fibre Handbag</h3>
+            <p>Eco-friendly handbags woven from dried banana fibre — stylish, strong and sustainable.</p>
+            <span class="price-tag">UGX 35,000 / bag</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="handicraft">
+          <div class="card-img">🖼️</div>
+          <div class="card-body">
+            <h3>Bark Cloth Wall Art</h3>
+            <p>Traditional Ugandan bark cloth (mutuba) painted with local patterns and designs.</p>
+            <span class="price-tag">UGX 40,000 / piece</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="handicraft">
+          <div class="card-img">🎍</div>
+          <div class="card-body">
+            <h3>Woven Reed Mat</h3>
+            <p>Handwoven floor mats made from dried reeds. Durable, colourful and practical.</p>
+            <span class="price-tag">UGX 20,000 / mat</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="handicraft">
+          <div class="card-img">📿</div>
+          <div class="card-body">
+            <h3>Bead Jewellery Set</h3>
+            <p>Handmade African bead necklaces and bracelets. Great for gifts and personal wear.</p>
+            <span class="price-tag">UGX 12,000 / set</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="handicraft">
+          <div class="card-img">🪔</div>
+          <div class="card-body">
+            <h3>Wax Candles</h3>
+            <p>Handmade natural beeswax candles in various sizes. Long-burning and lightly scented.</p>
+            <span class="price-tag">UGX 5,000 / pair</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="handicraft">
+          <div class="card-img">🧵</div>
+          <div class="card-body">
+            <h3>Embroidered Table Runner</h3>
+            <p>Hand-embroidered table runners in traditional Ugandan patterns. Adds elegance to any table.</p>
+            <span class="price-tag">UGX 22,000 / runner</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="handicraft">
+          <div class="card-img">🧸</div>
+          <div class="card-body">
+            <h3>Fabric Rag Doll</h3>
+            <p>Handmade cloth dolls dressed in traditional kitenge fabric. Safe for children of all ages.</p>
+            <span class="price-tag">UGX 10,000 / doll</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="handicraft">
+          <div class="card-img">🧴</div>
+          <div class="card-body">
+            <h3>Shea Butter Lotion</h3>
+            <p>Handcrafted moisturising lotion made from pure shea butter and natural essential oils.</p>
+            <span class="price-tag">UGX 9,000 / bottle</span>
+          </div>
+        </div>
+
+      </div><!-- end grid -->
+
+      <!-- PRICING TABLE NOTE -->
+      <div style="margin-top:50px;background:var(--white);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);">
+        <h3 style="color:var(--green-dark);margin-bottom:14px;">📋 Pricing Notes</h3>
+        <p style="margin:0;font-size:0.93rem;color:var(--text-mid);">
+          All prices are in Ugandan Shillings (UGX) and are subject to seasonal change. Bulk discounts are available for orders above UGX 100,000. 
+          We deliver within Kampala for a delivery fee of UGX 5,000. Contact us via WhatsApp on <strong>+256 700 123 456</strong> to place an order.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER CTA -->
+  <section class="section section-green" style="text-align:center;">
+    <div class="container">
+      <h2>Ready to Order?</h2>
+      <p style="max-width:500px;margin:14px auto 26px;">Contact us today via phone, WhatsApp or our contact form and we will arrange delivery to your location in Kampala.</p>
+      <a href="contact.html" class="btn btn-primary">Contact Us to Order</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="margin-bottom:14px;">
+            <div class="logo-icon">🌿</div>
+            <div class="logo-text" style="color:var(--gold-light);">Kyankima<span style="color:rgba(255,255,255,0.5);">Women's Cooperative</span></div>
+          </div>
+          <p>Empowering women through agriculture, crafts and community since 2010.</p>
+        </div>
+        <div><p class="footer-heading">Quick Links</p>
+          <ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="health.html">Health Tips</a></li></ul>
+        </div>
+        <div><p class="footer-heading">Support</p>
+          <ul class="footer-links"><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact Us</a></li></ul>
+        </div>
+        <div><p class="footer-heading">Contact</p>
+          <ul class="footer-links"><li>📞 +256 700 123 456</li><li>📱 WhatsApp Available</li><li>✉️ info@kyankimawomen.org</li><li>📍 Kampala, Uganda</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><div class="container">&copy; 2025 Kyankima Women's Cooperative. All rights reserved.</div></div>
+  </footer>
+
+  <script>
+    function toggleNav(){ document.getElementById('navLinks').classList.toggle('open'); }
+
+    function filterProducts(category, btn) {
+      // update active tab
+      document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+
+      // filter cards
+      document.querySelectorAll('#productsGrid .card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
